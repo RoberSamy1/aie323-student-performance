@@ -79,4 +79,4 @@ These estimates come from a historical two-school sample. Use hypothetical input
 
 ## Submission status
 
-The notebooks, final PDF report, and local app are available here. The [captioned app demo](Student-Performance-Demo.mp4) and presentation are ready. Public app deployment is pending. For a Streamlit Community Cloud deployment, use the published repository, choose `streamlit_app.py` as the entry point, and preserve the tested Python and dependency settings. [Streamlit deployment guide](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/deploy)
+The notebooks, final PDF report, and local app are available here. The [captioned app demo](Student-Performance-Demo.mp4) and presentation are ready. [Open the public Streamlit app](https://aie323-student-performance-cjqfbznshtm982rykmkrv4.streamlit.app/). For a Streamlit Community Cloud deployment, use the published repository, choose `streamlit_app.py` as the entry point, and preserve the tested Python and dependency settings. [Streamlit deployment guide](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/deploy)

@@ -48,6 +48,6 @@ Start with [README.md](README.md) for setup, [PROJECT_OVERVIEW.ipynb](PROJECT_OV
 - [x] Local Streamlit app and labeled What-If comparison
 - [x] Team guides, in-cell code comments, and final PDF report
 - [x] Publish the organized GitHub repository with source, dependencies, and setup steps
-- [ ] Deploy the app and verify the public URL from a signed-out session
+- [x] Deploy the app and verify access without signing in. [Public Streamlit app](https://aie323-student-performance-cjqfbznshtm982rykmkrv4.streamlit.app/)
 - [x] Prepare the presentation and record a 3–5 minute app demo
 - [ ] Confirm field measurement dates and validate on a new cohort before real-world use
